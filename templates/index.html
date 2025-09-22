@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TecGPT</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='chat.css') }}">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" crossorigin="anonymous" />
+</head>
+<body>
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="logo">N</div>
+    <nav class="nav-main">
+      <!-- veterinario -->
+      <a href="javascript:void(0)">
+        <img src="{{ url_for('static', filename='img/dogtor.png') }}" alt="" class="img-btn">
+      </a>
+      <!-- plantas -->
+      <a href="javascript:void(0)">
+        <img src="{{ url_for('static', filename='img/plantabot.png') }}" alt="" class="img-btn">
+      </a>
+    </nav>
+    <div class="user">
+      <img src="https://testingbot.com/free-online-tools/random-avatar/40" alt="user">
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="content">
+    <!-- Topbar -->
+    <header class="topbar">
+      <nav>
+        <h1>TecGPT</h1>
+      </nav>
+      <div class="profile">
+        <span class="notif"><i class="fa fa-bell"></i></span>
+        <div class="user-info">
+          <img src="https://testingbot.com/free-online-tools/random-avatar/30" alt="Luis grijalva">
+          <span>Luis Grijalva</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="row">
+      <!-- conversaciones -->
+      <div class="col1">
+        <div id="currentBot">
+            <img src="{{ url_for('static', filename='img/plantabot.png') }}" alt="" >
+            <h2 ></h2>
+        </div>
+        <ul id="conversaciones">
+          <li class="active"><a href="#">Conversación 1</a></li>
+        </ul>
+      </div>
+
+      <!-- CHAT -->
+      <div class="col2 chat-container">
+        <!-- Lista de mensajes -->
+        <div id="chat-box" class="messages">
+            <div id="chat-box-list">
+                <div class="chat-message user">
+                    <div class="bubble user-message">
+                        <div>
+                            <img src="https://testingbot.com/free-online-tools/random-avatar/30" alt="Luis grijalva" class="img-chat"> 
+                        </div>
+                        <div>
+                            <h3>Random user</h3>
+                            Hola, ¿cómo estás?
+                        </div>
+                            
+                    </div>
+                </div>
+                <div class="chat-message bot">
+                    <div class="bubble bot-message">
+                        <div>
+                            <img src="{{ url_for('static', filename='img/dogtor.png') }}" alt="" class="img-chat">
+                        </div>
+                        <div>
+                            <h3>DogTor</h3>
+                            Hola, ¿cómo estás?
+                        </div>
+                    </div>
+                </div>
+                
+                
+                
+                
+            </div>
+        </div>
+
+        <!-- Caja de mensaje -->
+        <div class="message-box">
+          <input type="text" id="message-input" placeholder="Escribe un mensaje...">
+          <button id="send-btn"><i class="fa fa-paper-plane"></i></button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+</body>
+</html>
+
+
