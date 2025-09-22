@@ -1,4 +1,4 @@
-# chatbot
+# ChatBot
 Se desarrolla un chatbot para probar en local, se toma un modelo entrenado y se desarrolla una interfaz gráfica
 
 
@@ -14,10 +14,12 @@ Se desarrolla un chatbot para probar en local, se toma un modelo entrenado y se 
 
 Para ahorrar tiempo, descarga los siguientes modelos de IA:
 
-Modelo DialogGPTSmall https://grijalvaromero.dev/models/DialoGPT-small.zip
+* Modelo DialogGPTSmall https://grijalvaromero.dev/models/DialoGPT-small.zip
 
-Modelo TinyLlama  https://grijalvaromero.dev/models/TinyLlama-1.1B-Chat-v1.0.zip
+* Modelo TinyLlama  https://grijalvaromero.dev/models/TinyLlama-1.1B-Chat-v1.0.zip
 
+* También debes descargar los archivos de este repositorio, ya sea que clones el repositorio, hagas un Fork o bien, presionar el botón verde de Code -> Download Zip
 
-* También debes descargar los archivos de este repositorio, ya sea que clones el repositorio o bien, presionar el botón de descargar -> zip 
+* Pega los modelos descargados en la carpeta models del repositorio.
+
 
